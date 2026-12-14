@@ -59,10 +59,6 @@ row = next(iter(ds))
 
 The first release, [cyberagent/FFHQ-Makeup](https://huggingface.co/datasets/cyberagent/FFHQ-Makeup), was published before the background blending step was added. Its makeup images may show color shifts in the background and clothing. The bare images and identity IDs are the same in both releases. We recommend using the background-blended release above.
 
-## Code
-
-The code and model weights of the data generation pipeline are not released.
-
 ## License
 
 We inherit the same license [https://github.com/NVlabs/ffhq-dataset?tab=readme-ov-file#licenses] from FFHQ. Use for commercial purposes is restricted under the dataset's **non-commercial license**.
